@@ -1,0 +1,29 @@
+# Temporary and backup files
+*.000
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups
+*-cache*
+*-bak
+*~
+_autosave-*
+*.tmp
+fp-info-cache
+~*.lck
+**/*-backups/*.zip
+
+# Local-only project settings
+*.kicad_prl
+
+# KiCad 9+ local snapshot history
+.history
+
+# Generated exports
+*.net
+*.dsn
+*.ses
+*.xml
+*.csv
+

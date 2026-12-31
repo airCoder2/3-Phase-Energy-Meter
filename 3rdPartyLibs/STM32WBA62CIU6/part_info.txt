@@ -1,0 +1,9 @@
+Manufacturer=STMicroelectronics
+PartNumber=STM32WBA62CIU6
+PartCategory=Integrated Circuit
+PackageCategory=Quad Flat No-Lead
+PinCount=49
+Version=3.1
+Released=2025-06-03 14:48:42
+Downloaded=2026-12-29 05:03:47
+3D=Y

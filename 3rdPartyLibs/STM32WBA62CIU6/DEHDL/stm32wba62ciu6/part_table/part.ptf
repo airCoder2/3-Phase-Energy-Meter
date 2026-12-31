@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'STM32WBA62CIU6'
+CLASS = IC
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "STMicroelectronics", "STM32WBA62CIU6" (!) = "", "QFN50P700X700X60-49N-D", "Quad Flat No-Lead", "511-STM32WBA62CIU6", "https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STM32WBA62CIU6?qs=a2MtRaTmNORXVHhjBd94bQ%3D%3D", "", "", "Multiprotocol wireless 32-bit MCU Arm-based Cortex-M33 with TrustZone, FPU, Bluetooth LE, IEEE802.15.4 radio solution", "https://www.st.com/resource/en/datasheet/stm32wba62ci.pdf", "0.6 mm"
+END_PART
+
+END.

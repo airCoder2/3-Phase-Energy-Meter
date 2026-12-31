@@ -1,0 +1,19 @@
+.STM32WBA62CIU6 :1 ;Multiprotocol wireless 32-bit MCU Arm-based Cortex-M33 with TrustZone, FPU, Bluetooth LE, IEEE802.15.4 radio solution
+QFN50P700X700X60-49N-D
+*STM IC
+*NGS
+*PLB 1="PB12" 2="PB11" 3="PA8" 4="PA7" 5="PA6" 6="VDDA" 7="PA5" 8="PA3" 9="PB10" 10="PA2" 11="VDD_1" 12="PA1" 13="VDDUSB" 14="PD9" 15="PD8" 16="PD7" 17="PD6" 18="PB8" 19="PC15-OSC32_OUT" 20="PC14-OSC32_IN" 21="PC13" 22="VDD_2" 23="PB4" 24="PB3" 25="PA15" 26="PA14" 27="PA13" 28="PA12" 29="PA11" 30="PB2" 31="PB1" 32="PB0" 33="PB15" 34="PH3-BOOT0" 35="VDD_3" 36="NRST" 37="RF" 38="VDDHPA" 39="VDDRF" 40="OSC_OUT" 41="OSC_IN" 42="VDDRFPA" 43="VDD_4" 44="VCAP" &
+45="PA10" 46="PA9" 47="PB14" 48="PB13" 49="VSS"
+*MXP 49
+*DFN STM32WBA62CIU6
+~!Manufacturer_Name (STMicroelectronics)
+~!Manufacturer_Part_Number (STM32WBA62CIU6)
+~!Mouser Part Number (511-STM32WBA62CIU6)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STM32WBA62CIU6?qs=a2MtRaTmNORXVHhjBd94bQ%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://www.st.com/resource/en/datasheet/stm32wba62ci.pdf)
+~!Height (0.6mm)
+~!3D_Model (STM32WBA62CIU6)
+STM32WBA62CIU6
+1.1!U 2.1!U 3.1!U 4.1!U 5.1!U 6.1!U 7.1!U 8.1!U 9.1!U 10.1!U 11.1!U 12.1!U 13.1!U 14.1!U 15.1!U 16.1!U 17.1!U 18.1!U 19.1!U 20.1!U 21.1!U 22.1!U 23.1!U 24.1!U 36.1!U 35.1!U 34.1!U 33.1!U 32.1!U 31.1!U 30.1!U 29.1!U 28.1!U 27.1!U 26.1!U 25.1!U 49.1!U 48.1!U 47.1!U 46.1!U 45.1!U 44.1!U 43.1!U 42.1!U 41.1!U 40.1!U 39.1!U 38.1!U 37.1!U 
