@@ -501,7 +501,7 @@
           "show": true
         }
       ],
-      "filter_string": "r25",
+      "filter_string": "D",
       "group_symbols": true,
       "include_excluded_from_bom": true,
       "name": "",
@@ -554,7 +554,7 @@
         "uuid": "eabab753-3abd-4878-8634-c7c4592f7c98"
       }
     ],
-    "used_designators": "L1-2,FB1-4,SL5,R1-68,R72-77,BT1,F1,Q1-3,Q10-12,TH1-2,#PWR1-16,J1-8,IC1,DS1,#GND_ISO10,#GND_ISO13,#GND_ISO35,C1-44,C52,C66-69,#SUPPLY1,U1-16,D1-10",
+    "used_designators": "TP1,DS1,IC1,J1-8,TH1-2,F1,Q1-3,Q10-12,C1-44,C52,C66-69,#GND_ISO10,#GND_ISO13,#GND_ISO35,D1-10,U1-16,#SUPPLY1,#PWR1-17,L1-2,FB1-4,SL5,BT1,R1-70,R72-77",
     "variants": []
   },
   "sheets": [
